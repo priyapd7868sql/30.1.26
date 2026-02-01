@@ -1,0 +1,21 @@
+LEVELS OF TESTING:
+The levels of testing are Unit testing,Integration testing,System testing and Acceptance testing.
+Unit testing: The testing of individual components to ensure they function correctly in isolation done by developers to verify that each unit works correctly.
+Example: testing a login function
+Integration testing: The process of testing how different modules orncomponents work together after they have been unit tested by developers.
+To identify issues in dataflow between modules.Example:check whether the login module correctly interacts with the dashboard module
+System testing: Testing the entire integrated app  done by testers.To validate the software is ready for deployment and use in the reak world.
+Example:Testing all features of an e-commerce application like login,search,add to cart and payment.
+Acceptance testing: Testing done to confirm whether the system meets business requirements.to decide whether the application is ready for release
+Example:Client testing the applicatins to verify if it meets their expectations.
+
+
+FUNCTIONAL AND N0N-FUNCTIONAL TESTING:
+
+   Functional testing                                                                                          Non-functional testing
+Test what the system does                                                                              Tests how the system performs
+Based on business requirements                                                                         Based on performance and quality standards
+Checks features and functions.                                                                         Checks speed,security,usability etc.,
+Functional testing include unit testing,integration testing,                                            Non-functional testing include performance testing,load testing,stress 
+system testing,smoke testing and regression testing                                                      testing,security testing and usability testing
+ex: Checking whether the "submit" button saves data correctly                                             Ex:Checking whether the application works smoothly with 1000 users at the sametime
